@@ -1,10 +1,13 @@
 # Welcome
 
-I am Serena, an undergraduate Computer Engineer interested in Machine Learning and Software Development. My drive and motivation: crafting solutions that bridge technology and real-world challenges.
- ## About Me
+I am Serena, Computer & Communications Engineering graduate, currently doing my Master 2 in Machine Intelligence & Data (MIND) at Sorbonne Université.  
 
-  - Current Focus: Applied ML research on satellite imagery for renewable energy mapping at GeoAI, alongside my final-year CCE studies.
-  - Goals: Deepen research in machine learning and computer vision
+## About Me
+
+- 🛰️ **Research:** Completed a GeoAI research internship at **CNRS Lebanon**, where I developed semantic segmentation models for rooftop solar PV on satellite imagery to map Lebanon's solar adoption against its NREAP 2030 targets
+- 📄 **Latest:** *Mapping Lebanon's Rooftop Solar Revolution*, poster at **ECRS 2026** (6th International Electronic Conference on Remote Sensing, MDPI); full proceedings paper in preparation
+- 🎓 **Studying:** M2 MIND at Sorbonne Université (2026–2027): LLM agent evaluation, deep learning, reproducibility research
+ 
 
 ## Skills & Technologies
 - **Languages**  
@@ -13,17 +16,23 @@ I am Serena, an undergraduate Computer Engineer interested in Machine Learning a
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-F7DF00?style=for-the-badge&logo=mathworks&logoColor=black)
 
-- **Data Science & ML**  
+- **Machine Learning & Data Science**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5B24?style=for-the-badge&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4EABE1?style=for-the-badge&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-FFA500?style=for-the-badge&logo=jupyter&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5B24?style=for-the-badge&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+- **Geospatial & Remote Sensing**
+![Rasterio](https://img.shields.io/badge/Rasterio-2E7D32?style=for-the-badge&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logo=leaflet&logoColor=white)
+![segmentation_models_pytorch](https://img.shields.io/badge/SMP-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 - **Web Development & Databases**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -42,25 +51,22 @@ I am Serena, an undergraduate Computer Engineer interested in Machine Learning a
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-005073?style=for-the-badge&logo=cisco&logoColor=white)
 ![Proteus](https://img.shields.io/badge/Proteus-DC143C?style=for-the-badge&logo=proteus&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-005073?style=for-the-badge&logo=cisco&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 
 ##  Academic Foundations  
-- Linear Algebra, Advanced Calculus, ODEs & PDEs  
-- Vector Analysis, Probability & Statistics  
-- Logic Design, Boolean Algebra  
-- Analog Electronics, Communication Systems (Analog/Digital, Microwaves)  
-- Microprocessors & Microcontrollers, Embedded Systems  
-- Computer Networks, Routing & Switching  
+- **Mathematics:** Linear Algebra, Advanced Calculus, ODEs & PDEs, Vector Analysis, Probability & Statistics
+- **Hardware & Embedded:** Logic Design, Analog Electronics, Microprocessors & Microcontrollers, Embedded Systems
+- **Communications & Networks:** Analog/Digital Communications, Microwaves, Computer Networks, Routing & Switching
+
 
 
 ---
 ## Contact
 
-  LinkedIn: [Serena H.](https://www.linkedin.com/in/serena-haidar/)<br>
-  Email: serenahaidar77@gmail.com
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Serena%20H.-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serena-haidar/)
+[![Email](https://img.shields.io/badge/Email-serenahaidar77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:serenahaidar77@gmail.com)
 
 <!---
 Serena-github-c/Serena-github-c is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
