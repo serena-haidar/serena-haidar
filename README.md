@@ -1,7 +1,10 @@
 # Welcome
 
 I am Serena, Computer & Communications Engineering graduate, currently doing my Master 2 in Machine Intelligence & Data (MIND) at Sorbonne Université.  
-[Portfolio](https://serena-haidar.github.io) · [LinkedIn](https://www.linkedin.com/in/serena-haidar/) · [Email](mailto:serenahaidar77@gmail.com)
+[![Portfolio](https://img.shields.io/badge/🌐_View_my_Portfolio-serena--haidar.github.io-6C63FF?style=for-the-badge)](https://serena-haidar.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serena-haidar/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:serenahaidar77@gmail.com)
+
 ## About Me
 
 - 🛰️ **Research:** Completed a GeoAI research internship at **CNRS Lebanon**, where I developed semantic segmentation models for rooftop solar PV on satellite imagery to map Lebanon's solar adoption against its NREAP 2030 targets
