@@ -1,7 +1,7 @@
 # Welcome
 
 I am Serena, Computer & Communications Engineering graduate, currently doing my Master 2 in Machine Intelligence & Data (MIND) at Sorbonne Université.  
-
+[Portfolio](https://serena-haidar.github.io) · [LinkedIn](https://www.linkedin.com/in/serena-haidar/) · [Email](mailto:serenahaidar77@gmail.com)
 ## About Me
 
 - 🛰️ **Research:** Completed a GeoAI research internship at **CNRS Lebanon**, where I developed semantic segmentation models for rooftop solar PV on satellite imagery to map Lebanon's solar adoption against its NREAP 2030 targets
@@ -10,8 +10,11 @@ I am Serena, Computer & Communications Engineering graduate, currently doing my 
 
  ## Research
  **Mapping Lebanon's rooftop solar revolution** · Research internship, [GeoAI ](https://geogroup.ai/), CNRS Lebanon
+
 Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser than the resolutions usually used in the literature, with district-level capacity estimates compared against Lebanon's NREAP 2030 targets.
-📄 Poster at **ECRS 2026** (6th International Electronic Conference on Remote Sensing, MDPI); full proceedings paper in preparation.
+
+📄 [Poster at **ECRS 2026**](https://sciforum.net/paper/34648) (6th International Electronic Conference on Remote Sensing, MDPI); full proceedings paper in preparation.
+
 `PyTorch` `segmentation_models_pytorch` `rasterio` `GeoPandas` 
 
 
@@ -97,11 +100,7 @@ Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser t
 - **Communications & Networks:** Analog/Digital Communications, Microwaves, Computer Networks, Routing & Switching
 
 ---
-## Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Serena%20H.-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serena-haidar/)
-[![Email](https://img.shields.io/badge/Email-serenahaidar77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:serenahaidar77@gmail.com)
-
+ 
 <!---
 Serena-github-c/Serena-github-c is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
