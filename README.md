@@ -68,9 +68,9 @@ Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser t
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 - **Geospatial & Remote Sensing**
+- ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
 ![Rasterio](https://img.shields.io/badge/Rasterio-2E7D32?style=for-the-badge&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logoColor=white)
-![Folium](https://img.shields.io/badge/Folium-77B829?style=for-the-badge&logo=leaflet&logoColor=white)
 ![segmentation_models_pytorch](https://img.shields.io/badge/SMP-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 - **Web Development & Databases**  
