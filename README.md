@@ -9,7 +9,7 @@ I am Serena, Computer & Communications Engineering graduate, currently doing my 
 - 🎓 **Studying:** M2 MIND at Sorbonne Université (2026–2027): LLM agent evaluation, deep learning, reproducibility research
 
  ## Research
- **Mapping Lebanon's rooftop solar revolution** · Research internship, [GeoAI ](https://geogroup.ai/), CNRS Lebanon
+ **Mapping Lebanon's rooftop solar revolution** · Research internship, [GeoAI](https://geogroup.ai/), CNRS Lebanon
 
 Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser than the resolutions usually used in the literature, with district-level capacity estimates compared against Lebanon's NREAP 2030 targets.
 
@@ -68,7 +68,7 @@ Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser t
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 - **Geospatial & Remote Sensing**
-- ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
 ![Rasterio](https://img.shields.io/badge/Rasterio-2E7D32?style=for-the-badge&logoColor=white)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logoColor=white)
 ![segmentation_models_pytorch](https://img.shields.io/badge/SMP-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -88,10 +88,7 @@ Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser t
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-005073?style=for-the-badge&logo=cisco&logoColor=white)
-![Proteus](https://img.shields.io/badge/Proteus-DC143C?style=for-the-badge&logo=proteus&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-005073?style=for-the-badge&logo=cisco&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
 
 
 ##  Academic Foundations  
@@ -100,8 +97,4 @@ Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser t
 - **Communications & Networks:** Analog/Digital Communications, Microwaves, Computer Networks, Routing & Switching
 
 ---
- 
-<!---
-Serena-github-c/Serena-github-c is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
