@@ -7,7 +7,43 @@ I am Serena, Computer & Communications Engineering graduate, currently doing my 
 - 🛰️ **Research:** Completed a GeoAI research internship at **CNRS Lebanon**, where I developed semantic segmentation models for rooftop solar PV on satellite imagery to map Lebanon's solar adoption against its NREAP 2030 targets
 - 📄 **Latest:** *Mapping Lebanon's Rooftop Solar Revolution*, poster at **ECRS 2026** (6th International Electronic Conference on Remote Sensing, MDPI); full proceedings paper in preparation
 - 🎓 **Studying:** M2 MIND at Sorbonne Université (2026–2027): LLM agent evaluation, deep learning, reproducibility research
+
+ ## Research
+ **Mapping Lebanon's rooftop solar revolution** · Research internship, [GeoAI ](https://geogroup.ai/), CNRS Lebanon
+Semantic segmentation of rooftop solar PV on 0.87 m satellite imagery, coarser than the resolutions usually used in the literature, with district-level capacity estimates compared against Lebanon's NREAP 2030 targets.
+📄 Poster at **ECRS 2026** (6th International Electronic Conference on Remote Sensing, MDPI); full proceedings paper in preparation.
+`PyTorch` `segmentation_models_pytorch` `rasterio` `GeoPandas` 
+
+
+## AI systems
  
+* [CareerCompassAI](https://github.com/MostafaDawi/career_recommendation_system): a career recommendation system that matches students, graduates and freelancers to jobs based on their skills, interests and personality, using embedding similarity search, plus an FAQ chatbot. Microservices built with FastAPI, Qdrant, Postgres, React and Docker. Team project.
+  
+## Deep learning and computer vision
+ 
+* [Landmark classification](https://github.com/serena-haidar/Landmark-Image_Classification-PyTorch-CNN): a PyTorch CNN that identifies landmarks in user-supplied photos.
+* [Waste classification](https://github.com/serena-haidar/Deep-Learning--Waste-Classification): a CNN that sorts images of waste into biodegradable and non-biodegradable.
+* [Bike vs motorcycle](https://github.com/serena-haidar/AWS-Sagemaker-Image-Classification-Bike-vs-Motorcycle): image classification trained and deployed on AWS SageMaker.
+* [Handwritten digits](https://github.com/serena-haidar/Hanwritten-Digit-Classification-PyTorch): a neural network classifier for handwritten digits in PyTorch.
+  
+## Machine learning
+ 
+* [Bank client classification](https://github.com/serena-haidar/Bank-Client-Classification): predicting whether clients will subscribe to a term deposit from demographic and behavioural features.
+* [Laptop price prediction](https://github.com/serena-haidar/ML-Laptops-Price-Prediction): regression models for laptop prices.
+* [Water potability](https://github.com/serena-haidar/ML-water-potability): classifying whether water is safe to drink.
+  
+## Signal processing and communications
+ 
+* [SSB modulation](https://github.com/serena-haidar/Analog-Communications-System---SSB-Modulation): single-sideband modulation and demodulation in Python, comparing Hilbert-transform and filter-based methods.
+* [Digital communication system](https://github.com/serena-haidar/Digital_communications_System): an end-to-end digital communication chain in Octave.
+  
+## Embedded and software
+ 
+* [Smart cane](https://github.com/serena-haidar/Arduino-Smart-Cane-Project): an assistive device for visually impaired users, using ultrasonic sensors to detect obstacles and water puddles, with vibration feedback and GPS. Arduino, ESP32, C++.
+* [Bakery web system](https://github.com/serena-haidar/Bakery-Web-System-): an ordering and product-management website in PHP and MySQL.
+* [Library management system](https://github.com/serena-haidar/Library-Management-System): a Java Swing desktop app backed by MySQL.
+* [Taxi reservation system](https://github.com/serena-haidar/Taxi_Reservation_System): relational database design and implementation in MySQL.
+
 
 ## Skills & Technologies
 - **Languages**  
@@ -59,8 +95,6 @@ I am Serena, Computer & Communications Engineering graduate, currently doing my 
 - **Mathematics:** Linear Algebra, Advanced Calculus, ODEs & PDEs, Vector Analysis, Probability & Statistics
 - **Hardware & Embedded:** Logic Design, Analog Electronics, Microprocessors & Microcontrollers, Embedded Systems
 - **Communications & Networks:** Analog/Digital Communications, Microwaves, Computer Networks, Routing & Switching
-
-
 
 ---
 ## Contact
